@@ -1,0 +1,49 @@
+https://www.prodigygame.com/main-en/jobs/open-positions/
+
+Your Impact:
+
+Provide input on technical design, services architecture, and product features
+Research, evaluate, and analyze technical and design requirements
+Develop platform libraries, tools, components, and services that are scalable, secure, maintainable, and reliable
+Work cross-functionally with an agile team
+Support and input on technical priorities for overall education backend architecture and company APIs, enabling the team to better support the end-product
+Collaborate with technical leads and product owners to gather and prioritize project requirements
+Provide foundational services that will enable all software development teams’ domains
+Who You Are:
+
+Proficient knowledge of a backend programming language (JavaScript, Ruby, Python)
+Solid experience writing RESTful API endpoints
+Passion for user experience, performance, and uptime
+Understanding of containerized systems using Kubernetes or Docker
+Knowledge of relational databases (PostgreSQL, MSSQL, etc.)
+Experience working with NoSQL databases (DynamoDB, Redis, MongoDB, etc.)
+Basic understanding of frontend technologies and platforms, such as JavaScript, HTML5, and CSS3
+Knowledge of security best practices
+Ability to collaborate with product designers and frontend developers
+A love for learning and staying on top of the latest in web development
+Proficient understanding of code versioning tools, such as Git
+Our Core Technologies:
+
+Backend: Ruby, Ruby on Rails, JavaScript, Node.js, Python, Flask/Django, GraphQL, PostgreSQL, AWS
+Frontend: React, ES6
+Bonus Points For:
+
+Demonstrated working knowledge and experience with GraphQL
+Demonstrated working knowledge and experience with Lean, DevOps, and Agile Mindset
+Experience with CI/CD pipelines and infrastructure as code
+Ability to work with other programming languages
+Experience with AWS technologies - EC2, RDS, Redshift, Firehose, etc.
+Familiarity with ES6 and beyond
+Experience with unit testing and testing frameworks
+What We Offer:
+
+A culture of transparency, where team members are involved in important conversations
+Full health benefits from day one (1)  for you and your family, fully covered! 
+We are a profitable company, with eligibility to participate in stock options for all full-time permanent employees
+Learning and development budget for all full-time employees to use towards career growth and development opportunities 
+We recognize 9-5 is not for everyone! We offer flexible working hours that will allow you to schedule your workday with a bit more freedom! 
+
+While we operate 100% remotely, for the time being, we understand the importance of togetherness. We offer frequent and fun team and company events, to stay connected and in the know.
+
+
+https://www.prodigygame.com/main-en/jobs/open-positions/27155b5d-4c6e-435b-b6a7-9e885c6b0fd8/
